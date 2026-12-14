@@ -1,0 +1,19 @@
+{
+  "geode": "v6.1.0",
+  "gd": {
+    "win": "*",
+    "android": "*"
+  },
+  "id": "orfumgd.uselessbutton",
+  "name": "Useless Button",
+  "version": "v1.0.0",
+  "developer": "OrfumGD",
+  "description": "A random button that does nothing (this is my first geode mod)",
+  "dependencies": {
+    "geode.node-ids": ">=1.12.0"
+  },
+  "tags": [
+    "joke",
+    "interface"
+  ]
+}
